@@ -203,8 +203,11 @@ public final class RosetteBuilderTopComponent extends TopComponent implements Pr
     try {
       double degrees = 0.0;
       out.println("degrees\tradius");
+      double maxDef = cRosette.getMaxDeflection();
       do {
-        out.println(F4.format(degrees) + "\t" + F4.format(radius - cRosette.getAmplitudeAt(degrees)));
+        // Use deflectionAt() directly (like paint2 does), scaled to the requested radius
+        double deflection = (maxDef > 0.0) ? cRosette.deflectionAt(degrees) / maxDef * cRosette.getPToP() : 0.0;
+        out.println(F4.format(degrees) + "\t" + F4.format(radius - deflection));
         degrees += delta;
       } while (degrees < 360.0);
 
