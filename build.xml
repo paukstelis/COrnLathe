@@ -10,7 +10,10 @@
 	<target name="build-mac" depends="suite.build-mac" description="Build Mac OS X Application">
 		<property name="nbdist-contents.dir" value="${dist.dir}/${app.name}.app/Contents"/>
 		<property name="nbdist-resources.dir" value="${nbdist-contents.dir}/Resources"/>
-
+                <property name="javafx.lib" value="/opt/javafx-sdk-21"/>
+                    <path id="javafx.module.path">
+                      <fileset dir="${javafx.lib}" includes="*.jar"/>
+                    </path>
 		<!-- Replace the icns file. -->
 		<delete file="${nbdist-resources.dir}/${app.name}.icns"/>
 		<copy tofile="${nbdist-resources.dir}/${app.name}.icns" file="${app.name}.icns" />

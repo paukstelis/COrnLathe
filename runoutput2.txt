@@ -1,0 +1,3249 @@
+Buildfile: /home/paul/git/COrnLathe/build.xml
+
+download:
+
+-taskdefs:
+
+-init-build-dir:
+
+-convert-old-project:
+
+-init:
+
+branding:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+release:
+
+-hide-excluded-modules:
+
+build:
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+Scanning for modules in /snap/netbeans/145/netbeans/ide
+Scanning for modules in /snap/netbeans/145/netbeans/platform
+Scanning for modules in suite /home/paul/git/COrnLathe
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.clclass
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.comment
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.controls
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.cornlatheprefs
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.datanavigator
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+     [copy] Copying 8 files to /home/paul/git/COrnLathe/build/cluster
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for org.libwrap
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.drawables
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.cutlist
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.cutlistviewer
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.spirals
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.profiles
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.profileeditor
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.patterns
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.patterneditor
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.patternbar
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.cutters
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+[parseprojectxml] No such dir /home/paul/git/COrnLathe/Outline/test/unit/src; should not define test deps
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.outline
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.rosette
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.rosetteviewer
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.rosettebuilder
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.cutpoints
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 1 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.outlineeditor
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.gcodeoutput
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 1 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.cornfile
+
+taskdefs:
+
+-build-dir-init:
+
+-convert-old-project:
+
+common-init:
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+projectized-common.basic-init:
+
+basic-init:
+
+-release.dir:
+
+-release.files:
+
+files-init:
+
+nbm-license-init:
+
+build-init:
+
+-javac-init-nbjdk:
+
+-javac-init-bootclasspath-prepend:
+
+-javac-init-limit-modules:
+
+-javac-init-no-bootclasspath-prepend:
+
+-javac-init:
+
+init:
+
+up-to-date:
+
+-pre-compile:
+
+-do-compile:
+
+-post-compile:
+
+compile:
+
+jar-prep:
+
+-pre-jar:
+
+-do-jar:
+
+-post-jar:
+
+jar:
+
+netbeans-extra:
+
+javahelp:
+
+module-auto-deps:
+
+-pre-release:
+
+-do-release:
+
+-post-release:
+
+release:
+
+-init-startlevel:
+
+module-xml-regular:
+
+module-xml-autoload:
+
+module-xml-eager:
+
+-init-executables:
+
+chmod-executables:
+
+verify-class-linkage:
+
+-validate-layers:
+[xmlvalidate] 0 file(s) have been successfully validated.
+
+-verify-apichanges:
+
+-netbeans:
+
+netbeans:
+  [genlist] Generating Auto Update information for com.billooms.view3d
+
+-jdk-pre-preinit:
+
+-jdk-preinit:
+
+-jdk-warn:
+
+-jdk-presetdef-basic:
+
+-jdk-default:
+
+-jdk-init:
+
+run:
+
+-init:
+
+-prepare-as-app:
+
+-prepare-as-platform:
+
+run:
+     [exec] Picked up JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+     [exec] Jul 24, 2026 3:52:53 PM org.netbeans.ProxyURLStreamHandlerFactory register
+     [exec] SEVERE: No way to find original stream handler for jar protocol
+     [exec] java.lang.reflect.InaccessibleObjectException: Unable to make field transient java.net.URLStreamHandler java.net.URL.handler accessible: module java.base does not "opens java.net" to unnamed module @13221655
+     [exec] 	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:391)
+     [exec] 	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:367)
+     [exec] 	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:315)
+     [exec] 	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:183)
+     [exec] 	at java.base/java.lang.reflect.Field.setAccessible(Field.java:177)
+     [exec] 	at org.netbeans.ProxyURLStreamHandlerFactory.register(ProxyURLStreamHandlerFactory.java:59)
+     [exec] 	at org.netbeans.JarClassLoader.<clinit>(JarClassLoader.java:131)
+     [exec] 	at org.netbeans.MainImpl.execute(MainImpl.java:166)
+     [exec] 	at org.netbeans.MainImpl.main(MainImpl.java:60)
+     [exec] 	at org.netbeans.Main.main(Main.java:58)
+     [exec] 
+     [exec] -------------------------------------------------------------------------------
+     [exec] >Log Session: Friday, July 24, 2026, 3:52:53 PM Eastern Daylight Time
+     [exec] >System Info: 
+     [exec]   Product Version         = COrnLathe3
+     [exec]   Operating System        = Linux version 6.8.0-134-lowlatency running on amd64
+     [exec]   Java; VM; Vendor        = 21.0.11; OpenJDK 64-Bit Server VM 21.0.11+10-1-24.04.2-Ubuntu; Ubuntu
+     [exec]   Runtime                 = OpenJDK Runtime Environment 21.0.11+10-1-24.04.2-Ubuntu
+     [exec]   Java Home               = /usr/lib/jvm/java-21-openjdk-amd64
+     [exec]   System Locale; Encoding = en_US (cornlathe3); UTF-8
+     [exec]   Home Directory          = /home/paul
+     [exec]   Current Directory       = /home/paul/git/COrnLathe
+     [exec]   User Directory          = /home/paul/git/COrnLathe/build/testuserdir
+     [exec]   Cache Directory         = /home/paul/git/COrnLathe/build/testuserdir/var/cache
+     [exec]   Installation            = /home/paul/git/COrnLathe/build/cluster
+     [exec]                             /snap/netbeans/145/netbeans/ide
+     [exec]                             /snap/netbeans/145/netbeans/platform
+     [exec]                             /snap/netbeans/145/netbeans/platform
+     [exec]   Boot & Ext. Classpath   = 
+     [exec]   Application Classpath   = /snap/netbeans/145/netbeans/platform/lib/boot.jar:/snap/netbeans/145/netbeans/platform/lib/org-openide-modules.jar:/snap/netbeans/145/netbeans/platform/lib/org-openide-util-lookup.jar:/snap/netbeans/145/netbeans/platform/lib/org-openide-util-ui.jar:/snap/netbeans/145/netbeans/platform/lib/org-openide-util.jar
+     [exec]   Startup Classpath       = /snap/netbeans/145/netbeans/platform/core/asm-9.9.jar:/snap/netbeans/145/netbeans/platform/core/asm-commons-9.9.jar:/snap/netbeans/145/netbeans/platform/core/asm-tree-9.9.jar:/snap/netbeans/145/netbeans/platform/core/core-base.jar:/snap/netbeans/145/netbeans/platform/core/core.jar:/snap/netbeans/145/netbeans/platform/core/org-netbeans-libs-asm.jar:/snap/netbeans/145/netbeans/platform/core/org-openide-filesystems-compat8.jar:/snap/netbeans/145/netbeans/platform/core/org-openide-filesystems.jar:/home/paul/git/COrnLathe/build/cluster/core/locale/core_cornlathe3.jar
+     [exec]   Java Boot Modules       = [java.base, java.compiler, java.datatransfer, java.desktop, java.instrument, java.logging, java.management, java.management.rmi, java.naming, java.net.http, java.prefs, java.rmi, java.scripting, java.security.jgss, java.security.sasl, java.smartcardio, java.sql, java.sql.rowset, java.transaction.xa, java.xml, java.xml.crypto, jdk.accessibility, jdk.attach, jdk.charsets, jdk.compiler, jdk.crypto.cryptoki, jdk.crypto.ec, jdk.dynalink, jdk.editpad, jdk.httpserver, jdk.internal.ed, jdk.internal.jvmstat, jdk.internal.le, jdk.internal.opt, jdk.jartool, jdk.javadoc, jdk.jconsole, jdk.jdeps, jdk.jdi, jdk.jdwp.agent, jdk.jfr, jdk.jlink, jdk.jpackage, jdk.jshell, jdk.jsobject, jdk.jstatd, jdk.localedata, jdk.management, jdk.management.agent, jdk.management.jfr, jdk.naming.dns, jdk.naming.rmi, jdk.net, jdk.nio.mapmode, jdk.random, jdk.sctp, jdk.security.auth, jdk.security.jgss, jdk.unsupported, jdk.unsupported.desktop, jdk.xml.dom, jdk.zipfs]
+     [exec] -------------------------------------------------------------------------------
+     [exec] Gtk-Message: 15:52:54.262: Failed to load module "xapp-gtk3-module"
+     [exec] Gtk-Message: 15:52:54.262: Failed to load module "appmenu-gtk-module"
+     [exec] WARNING [org.netbeans.core.modules]: the modules [org.netbeans.modules.xml.text] use org.netbeans.modules.editor.deprecated.pre65formatting which is deprecated.
+     [exec] WARNING [org.netbeans.core.modules]: the modules [org.netbeans.modules.xml.text] use org.netbeans.modules.editor.structure which is deprecated.
+     [exec] WARNING [org.openide.filesystems.Ordering]: Not all children in Services/MIMEResolver/ marked with the position attribute: [com-billooms-cornfile-COrnFileDataObject-Namespace.xml, com-billooms-gcodeoutput-GCodeDataObject-Extension.xml], but some are: [org-openide-loaders-DataLoaderPool$InstanceLoaderSystem-Extension.xml@44, org-netbeans-core-startup-layers-SystemFileSystem-Extension.xml@90, org-netbeans-core-ide-ServiceTabProcessor-Extension.xml@141, org-netbeans-modules-editor-settings-storage-SettingsProvider-Registration.xml@330, org-netbeans-modules-url-URLDataObject-Extension.xml@360, org-netbeans-modules-pdf-PDFDataObject-Extension.xml@370, org-netbeans-lib-editor-codetemplates-storage-CodeTemplatesStorage-Namespace.xml@520, org-netbeans-modules-markdown-MarkdownDataObject-Extension.xml@20367, org-netbeans-modules-svg-SVGDataObject-Extension.xml@21367, org-netbeans-modules-xml-XMLDataObject-MIME_PLAIN_XML-Registration.xml@60001, org-netbeans-modules-xml-DTDDataObject-Extension.xml@60002, org-netbeans-modules-xml-EntityDataObject-Extension.xml@60003, org-netbeans-modules-xml-XMLDataObject-MIME_XSD_XML-Registration.xml@60004, org-netbeans-modules-xml-XMLDataObject-Registration.xml@999000, org-netbeans-modules-defaults-mime-wav.xml@2147483000]
+     [exec] WARNING [org.openide.filesystems.Ordering]: Not all children in Services/MIMEResolver/ marked with the position attribute: [com-billooms-cornfile-COrnFileDataObject-Namespace.xml, com-billooms-gcodeoutput-GCodeDataObject-Extension.xml], but some are: [org-openide-loaders-DataLoaderPool$InstanceLoaderSystem-Extension.xml@44, org-netbeans-core-startup-layers-SystemFileSystem-Extension.xml@90, org-netbeans-core-ide-ServiceTabProcessor-Extension.xml@141, org-netbeans-modules-editor-settings-storage-SettingsProvider-Registration.xml@330, org-netbeans-modules-url-URLDataObject-Extension.xml@360, org-netbeans-modules-pdf-PDFDataObject-Extension.xml@370, org-netbeans-lib-editor-codetemplates-storage-CodeTemplatesStorage-Namespace.xml@520, org-netbeans-modules-markdown-MarkdownDataObject-Extension.xml@20367, org-netbeans-modules-svg-SVGDataObject-Extension.xml@21367, org-netbeans-modules-xml-XMLDataObject-MIME_PLAIN_XML-Registration.xml@60001, org-netbeans-modules-xml-DTDDataObject-Extension.xml@60002, org-netbeans-modules-xml-EntityDataObject-Extension.xml@60003, org-netbeans-modules-xml-XMLDataObject-MIME_XSD_XML-Registration.xml@60004, org-netbeans-modules-xml-XMLDataObject-Registration.xml@999000, org-netbeans-modules-defaults-mime-wav.xml@2147483000]
+     [exec] WARNING [org.netbeans.modules.editor.EditorModule]: Can't hack in to the JEditorPane's registry for kits: java.lang.reflect.InaccessibleObjectException: Unable to make field private static final java.lang.Object javax.swing.JEditorPane.kitRegistryKey accessible: module java.desktop does not "opens javax.swing" to unnamed module @516f9ffb
+     [exec] INFO [org.netbeans.core.startup.NbEvents]: Turning on modules:
+     [exec] 	org.openide.util.lookup [8.66 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.util [9.40 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.util.ui [9.41 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.modules [7.80 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.annotations.common/1 [1.60 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.filesystems [9.45 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.awt [7.100 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.progress/1 [1.80 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.progress.nb [1.80 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.dialogs [7.79 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.nodes [7.77 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.windows [6.109 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.jsvg/2 [2.4 1.7.1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.util.ui.svg [1.26 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.mimelookup/1 [1.72 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.text [6.101 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.scripting [1.29 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.swing.tabcontrol [1.89 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.swing.outline [1.66 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.explorer [6.94 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.actions [6.71 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.queries/1 [1.75 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.templates [1.40 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.filesystems.nb [9.42 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.loaders [7.102 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.intent [1.34 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.io [1.35 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.io [1.81 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.openide.filesystems.compat8 [9.41 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.swing.plaf [1.74 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.keyring [1.56 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.asm [5.35 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.bootstrap/1 [2.111 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.startup.base [1.94.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.startup/1 [1.95.0.1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.sampler [1.46 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core/2 [3.83 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.spi.quicksearch [1.59 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.options.api/1 [1.77 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.flatlaf/1 [1.26 3.7.1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.swing.laf.flatlaf [1.25 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.spi.tasklist/1 [1.67.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.spi.palette/1 [1.78 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.spi.navigator/1 [1.70 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.settings/1 [1.89 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.util/1 [1.97 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.document [1.41.0.3 3 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.lexer/2 [1.95.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.lib2/1 [2.52.0.55.3 55 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.lsp/1 [1.38 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.settings.lib [1.83.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.fold/1 [1.77 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.indent/2 [1.75 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.guards/1 [1.65 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.lib/3 [4.39.0.23.3.55 23 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.spi.editor.hints/0 [1.74.0.8.55 8 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.xml/1 [1.76 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.projectapi/1 [1.104 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.core/2 [1.75.0.4 4 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.xam/1 [1.64.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.lexer [1.62 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.xdm/1 [1.66.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.multiview/1 [1.76 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.xml.ui/1 [1.76 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.apache.xml.resolver [1.63.0.12 12 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.retriever/1 [1.63 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.schema.model/1 [1.64.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.axi [1.65 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.projectuiapi.base/1 [1.118.0.9 9 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.projectuiapi/1 [1.121.0.8 8 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.options.keymap [1.69 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.settings.storage/1 [1.84.0.1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.fold.nbui [1.44.0.55 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor/3 [1.119.0.6.3.23.55 6 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.indent.support [1.74 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.java.classpath/1 [1.86 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.lucene/9 [9.0 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.masterfs/2 [2.87.0.2 2 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.parsing.lucene/3 [3.0.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.parsing.api/1 [9.39.0.8 8 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.breadcrumbs/0 [1.49 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.bracesmatching/0 [1.71.0.55 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.deprecated.pre65formatting/0 [1.63.0.1.6.23.55 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.options.editor/1 [1.93 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.errorstripe.api/1 [2.64.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.errorstripe/2 [2.66.0.1.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.completion/1 [1.77.0.2 2 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.codetemplates/1 [1.76.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.actions/1 [1.63.0.55 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.project.indexingbridge [1.49 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.parsing.indexing [9.44.0.1.3.8 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.diff/1 [1.83.0.42.1 42 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.refactoring.api [1.79.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.csl.types/1 [1.32 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.ui/1 [1.77 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.search [1.53 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.jumpto/1 [1.87.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.csl.api/2 [2.90.0.2.1.1.8.1 2 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.structure/1 [1.79.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.text/2 [1.91.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml [1.65 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.xerces/1 [1.70.0.281 281 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.tax/2 [1.76.0.281 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.tools/2 [1.75 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.catalog/2 [3.36.0.4 4 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.xml.catalog.ui [2.35.0.4 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.settings/1 [1.81 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.api.dashboard/0 [0.9 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.sendopts/2 [2.68 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.utilities/1 [1.93 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.windows/2 [2.117 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.texttools/0 [1.2 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.jcodings/2 [1.5 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	com.google.gson [2.13.2 2.13.2]
+     [exec] 	org.netbeans.modules.textmate.lexer/0 [1.34.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.terminal [1.59 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.lib.terminalemulator [1.69 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.terminal.nb [1.32 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.ide/1 [1.73 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.svg [1.3 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.projectapi.nb [1.36 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.project.spi.intern [1.35 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.project.spi.intern.impl [1.35 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.progress.ui [1.65 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.print [7.58 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.parsing.nb [1.36.0.8.1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.masterfs.ui [2.35.0.2 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.masterfs.nio2 [1.47 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.jna/2 [2.27 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.masterfs.linux [1.45 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.flexmark [1.26 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.markdown [1.20 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.keyring.fallback [1.40 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.keyring.impl [1.56 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.favorites/1 [1.78 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.mimelookup.impl/1 [1.64 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.editor.autosave/1 [1.23 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.docker.editor/0 [1.32 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.modules.defaults/1 [1.63 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.graalsdk [1.33 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.truffleapi [1.33 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.osgi [1.54 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.json_simple/1 [0.44 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.jna.platform/2 [2.27 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.libs.felix [2.47 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.output2/1 [1.74 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.network [1.44 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.netigso [1.63 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.nativeaccess/1 [1.63 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.multitabs/1 [1.44.0.1 1 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.core.io.ui/1 [1.62 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.netbeans.agent [1.4 30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d]
+     [exec] 	org.libwrap [1.0 260724]
+     [exec] 	com.billooms.clclass/1 [1.0 260724]
+     [exec] 	com.billooms.drawables/1 [1.0 260724]
+     [exec] 	com.billooms.profiles/1 [1.0 260724]
+     [exec] 	com.billooms.cornlatheprefs/1 [1.0 260724]
+     [exec] 	com.billooms.cutters/1 [1.0 260724]
+     [exec] 	com.billooms.outline/1 [1.0 260724]
+     [exec] 	com.billooms.patterns/1 [1.0 260724]
+     [exec] 	com.billooms.rosette/1 [1.0 260724]
+     [exec] 	com.billooms.controls/1 [1.0 260724]
+     [exec] 	com.billooms.spirals/1 [1.0 260724]
+     [exec] 	com.billooms.cutlist/1 [1.0 260724]
+     [exec] 	com.billooms.patternbar/1 [1.0 260724]
+     [exec] 	com.billooms.cutpoints/1 [1.0 260724]
+     [exec] 	com.billooms.outlineeditor/1 [1.0 260724]
+     [exec] 	com.billooms.gcodeoutput/1 [1.0 260724]
+     [exec] 	com.billooms.comment/1 [1.0 260724]
+     [exec] 	com.billooms.cornfile/1 [1.0 260724]
+     [exec] 	com.billooms.view3d/1 [1.0 260724]
+     [exec] 	com.billooms.rosetteviewer/1 [1.0 260724]
+     [exec] 	com.billooms.rosettebuilder [1.0 260724]
+     [exec] 	com.billooms.profileeditor/1 [1.0 260724]
+     [exec] 	com.billooms.patterneditor/1 [1.0 260724]
+     [exec] 	com.billooms.datanavigator/1 [1.0 260724]
+     [exec] 	com.billooms.cutlistviewer [1.0 260724]
+     [exec] INFO [org.netbeans.core.netigso.Netigso]: bundle org.apache.felix.framework@7.0.5 started
+     [exec] INFO [org.netbeans.core.network.proxy.NetworkProxyReloader]: System network proxy resolver: Gnome
+     [exec] INFO [org.netbeans.core.network.proxy.gnome.GsettingsNetworkProxy]: GSettings system proxy resolver: direct connection
+     [exec] INFO [org.netbeans.core.network.proxy.NetworkProxyReloader]: System network proxy reloading succeeded.
+     [exec] INFO [org.netbeans.core.network.proxy.NetworkProxyReloader]: System network proxy - mode: direct
+     [exec] INFO [org.netbeans.core.network.proxy.NetworkProxyReloader]: System network proxy: fell to default (correct if direct mode went before)
+     [exec] Cannot initialize GTK colors - using hardcoded defaults: java.lang.reflect.InaccessibleObjectException: Unable to make protected abstract java.awt.Color javax.swing.plaf.synth.SynthStyle.getColorForState(javax.swing.plaf.synth.SynthContext,javax.swing.plaf.synth.ColorType) accessible: module java.desktop does not "opens javax.swing.plaf.synth" to unnamed module @7d4c5620
+     [exec] INFO [org.netbeans.ui.metrics.laf]: USG_LOOK_AND_FEEL
+     [exec] WARNING [javafx]: Unsupported JavaFX configuration: classes were loaded from 'unnamed module @2c3c6a44'
+     [exec] java.lang.UnsatisfiedLinkError: 'void com.sun.prism.es2.GLContext.nSetLight(long, long, int, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float)'
+     [exec] 	at com.sun.prism.es2.GLContext.nSetLight(Native Method)
+     [exec] 	at com.sun.prism.es2.GLContext.setLight(GLContext.java:816)
+     [exec] 	at com.sun.prism.es2.ES2Context.setLight(ES2Context.java:455)
+     [exec] 	at com.sun.prism.es2.ES2MeshView.setLight(ES2MeshView.java:111)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.addPointLight(NGShape3D.java:220)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.setupLights(NGShape3D.java:177)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.renderMeshView(NGShape3D.java:119)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.renderContent(NGShape3D.java:277)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.tk.quantum.ViewPainter.doPaint(ViewPainter.java:480)
+     [exec] 	at com.sun.javafx.tk.quantum.ViewPainter.paintImpl(ViewPainter.java:329)
+     [exec] 	at com.sun.javafx.tk.quantum.UploadingPainter.run(UploadingPainter.java:143)
+     [exec] 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+     [exec] 	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+     [exec] 	at com.sun.javafx.tk.RenderJob.run(RenderJob.java:58)
+     [exec] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+     [exec] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+     [exec] 	at com.sun.javafx.tk.quantum.QuantumRenderer$PipelineRunnable.run(QuantumRenderer.java:126)
+     [exec] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+     [exec] java.lang.UnsatisfiedLinkError: 'void com.sun.prism.es2.GLContext.nSetLight(long, long, int, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float)'
+     [exec] 	at com.sun.prism.es2.GLContext.nSetLight(Native Method)
+     [exec] 	at com.sun.prism.es2.GLContext.setLight(GLContext.java:816)
+     [exec] 	at com.sun.prism.es2.ES2Context.setLight(ES2Context.java:455)
+     [exec] 	at com.sun.prism.es2.ES2MeshView.setLight(ES2MeshView.java:111)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.addPointLight(NGShape3D.java:220)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.setupLights(NGShape3D.java:177)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.renderMeshView(NGShape3D.java:119)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.renderContent(NGShape3D.java:277)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.tk.quantum.ViewPainter.doPaint(ViewPainter.java:480)
+     [exec] 	at com.sun.javafx.tk.quantum.ViewPainter.paintImpl(ViewPainter.java:329)
+     [exec] 	at com.sun.javafx.tk.quantum.UploadingPainter.run(UploadingPainter.java:143)
+     [exec] 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+     [exec] 	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+     [exec] 	at com.sun.javafx.tk.RenderJob.run(RenderJob.java:58)
+     [exec] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+     [exec] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+     [exec] 	at com.sun.javafx.tk.quantum.QuantumRenderer$PipelineRunnable.run(QuantumRenderer.java:126)
+     [exec] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+     [exec] java.lang.UnsatisfiedLinkError: 'void com.sun.prism.es2.GLContext.nSetLight(long, long, int, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float)'
+     [exec] 	at com.sun.prism.es2.GLContext.nSetLight(Native Method)
+     [exec] 	at com.sun.prism.es2.GLContext.setLight(GLContext.java:816)
+     [exec] 	at com.sun.prism.es2.ES2Context.setLight(ES2Context.java:455)
+     [exec] 	at com.sun.prism.es2.ES2MeshView.setLight(ES2MeshView.java:111)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.addPointLight(NGShape3D.java:220)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.setupLights(NGShape3D.java:177)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.renderMeshView(NGShape3D.java:119)
+     [exec] 	at com.sun.javafx.sg.prism.NGShape3D.renderContent(NGShape3D.java:277)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.sg.prism.NGGroup.renderContent(NGGroup.java:270)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.doRender(NGNode.java:2074)
+     [exec] 	at com.sun.javafx.sg.prism.NGNode.render(NGNode.java:1966)
+     [exec] 	at com.sun.javafx.tk.quantum.ViewPainter.doPaint(ViewPainter.java:480)
+     [exec] 	at com.sun.javafx.tk.quantum.ViewPainter.paintImpl(ViewPainter.java:329)
+     [exec] 	at com.sun.javafx.tk.quantum.UploadingPainter.run(UploadingPainter.java:143)
+     [exec] 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+     [exec] 	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+     [exec] 	at com.sun.javafx.tk.RenderJob.run(RenderJob.java:58)
+     [exec] 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+     [exec] 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+     [exec] 	at com.sun.javafx.tk.quantum.QuantumRenderer$PipelineRunnable.run(QuantumRenderer.java:126)
+     [exec] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+     [exec] Diagnostic information
+     [exec] Input arguments:
+     [exec] 	-Djava.net.preferIPv4Stack=true
+     [exec] 	-Djdk.home=/usr/lib/jvm/java-21-openjdk-amd64
+     [exec] 	-Dnetbeans.running.environment=gnome
+     [exec] 	-Dnetbeans.dirs=/home/paul/git/COrnLathe/build/cluster:/snap/netbeans/145/netbeans/ide:/snap/netbeans/145/netbeans/platform
+     [exec] 	-Dnetbeans.home=/snap/netbeans/145/netbeans/platform
+     [exec] 	-Dnetbeans.logger.console=true
+     [exec] 	-ea
+     [exec] 	-XX:+HeapDumpOnOutOfMemoryError
+     [exec] 	-XX:HeapDumpPath=/home/paul/git/COrnLathe/build/testuserdir/var/log/heapdump.hprof
+     [exec] Compiler: HotSpot 64-Bit Tiered Compilers
+     [exec] Heap memory usage: initial 500.0MB maximum 8000.0MB
+     [exec] Non heap memory usage: initial 7.3MB maximum -1b
+     [exec] Garbage collector: G1 Young Generation (Collections=7 Total time spent=0s)
+     [exec] Garbage collector: G1 Concurrent GC (Collections=4 Total time spent=0s)
+     [exec] Garbage collector: G1 Old Generation (Collections=0 Total time spent=0s)
+     [exec] Classes: loaded=8639 total loaded=8640 unloaded 1
+     [exec] INFO [org.netbeans.core.ui.warmup.DiagnosticTask]: Total memory 33,554,276,352
+     [exec] INFO [null]: Total physical memory 33,554,276,352
+     [exec] WARNING [org.openide.filesystems.Ordering]: Found same position 500 for both Menu/Window/com-billooms-patterneditor-PatternEditorTopComponent.shadow and Menu/Window/org-netbeans-core-ide-ServicesTabAction.shadow
+     [exec] WARNING [org.openide.filesystems.Ordering]: Found same position 400 for both Menu/Window/com-billooms-rosetteviewer-RosetteViewerTopComponent.shadow and Menu/Window/org-netbeans-modules-favorites-View.shadow
+     [exec] Pattern Manager: 29 patterns found
+     [exec]   None
+     [exec]   N-Side
+     [exec]   Flower
+     [exec]   Sine
+     [exec]   HalfSine
+     [exec]   Heart
+     [exec]   Lotus
+     [exec]   BigSmall
+     [exec]   Triangle
+     [exec]   Tudor Rose
+     [exec]   HoltzA
+     [exec]   HoltzB
+     [exec]   HoltzC
+     [exec]   HoltzD
+     [exec]   HoltzE
+     [exec]   HoltzF
+     [exec]   HoltzG
+     [exec]   HoltzH
+     [exec]   HoltzI
+     [exec]   HoltzJ
+     [exec]   HoltzK
+     [exec]   HoltzL
+     [exec]   HoltzM
+     [exec]   HoltzN
+     [exec]   HoltzO
+     [exec]   HoltzP
+     [exec]   HoltzQ
+     [exec]   HoltzR
+     [exec]   HoltzS
+     [exec] Profile Manager: 9 profiles found
+     [exec]   Ideal
+     [exec]   Point60
+     [exec]   Point90
+     [exec]   Point120
+     [exec]   Point150
+     [exec]   Point160
+     [exec]   Flat
+     [exec]   Round
+     [exec]   Concave
+     [exec] WARNING [org.netbeans.core.windows.persistence]: [PersistenceManager.getTopComponentForID] Problem when deserializing TopComponent for tcID:'RosetteViewerTopComponent'. Reason: null
+     [exec] Content: 
+     [exec] <?xml version="1.0" encoding="UTF-8"?>
+     [exec] <!DOCTYPE settings PUBLIC "-//NetBeans//DTD Session settings 1.0//EN" "http://www.netbeans.org/dtds/sessionsettings-1_0.dtd">
+     [exec] <settings version="1.0">
+     [exec]   <instance class="com.billooms.rosetteviewer.RosetteViewerTopComponent"/>
+     [exec] </settings>
+     [exec] Class: class com.billooms.rosetteviewer.RosetteViewerTopComponent
+     [exec] Source: MultiFileObject@65b67f76[Windows2Local/Components/RosetteViewerTopComponent.settings]
+     [exec] Content: 
+     [exec] <?xml version="1.0" encoding="UTF-8"?>
+     [exec] <!DOCTYPE settings PUBLIC "-//NetBeans//DTD Session settings 1.0//EN" "http://www.netbeans.org/dtds/sessionsettings-1_0.dtd">
+     [exec] <settings version="1.0">
+     [exec]   <instance class="com.billooms.rosetteviewer.RosetteViewerTopComponent"/>
+     [exec] </settings>
+     [exec] Class: class com.billooms.rosetteviewer.RosetteViewerTopComponent
+     [exec] Source: MultiFileObject@65b67f76[Windows2Local/Components/RosetteViewerTopComponent.settings]
+     [exec] Caused: java.lang.NullPointerException: Cannot invoke "java.beans.PropertyChangeSupport.addPropertyChangeListener(java.beans.PropertyChangeListener)" because "this.pcs" is null
+     [exec] 	at com.billooms.rosette.RosetteEditPanel.addPropertyChangeListener(RosetteEditPanel.java:212)
+     [exec] 	at java.desktop/javax.swing.plaf.synth.SynthPanelUI.installListeners(SynthPanelUI.java:89)
+     [exec] 	at java.desktop/javax.swing.plaf.synth.SynthPanelUI.installUI(SynthPanelUI.java:69)
+     [exec] 	at java.desktop/javax.swing.JComponent.setUI(JComponent.java:740)
+     [exec] 	at java.desktop/javax.swing.JPanel.setUI(JPanel.java:153)
+     [exec] 	at java.desktop/javax.swing.JPanel.updateUI(JPanel.java:129)
+     [exec] 	at java.desktop/javax.swing.JPanel.<init>(JPanel.java:89)
+     [exec] 	at java.desktop/javax.swing.JPanel.<init>(JPanel.java:112)
+     [exec] 	at java.desktop/javax.swing.JPanel.<init>(JPanel.java:120)
+     [exec] 	at com.billooms.rosette.RosetteEditPanel.<init>(RosetteEditPanel.java:54)
+     [exec] 	at com.billooms.rosetteviewer.RosetteViewerTopComponent.<init>(RosetteViewerTopComponent.java:91)
+     [exec] 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+     [exec] Caused: java.lang.reflect.InvocationTargetException
+     [exec] 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:72)
+     [exec] 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+     [exec] 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+     [exec] 	at org.netbeans.modules.settings.convertors.XMLSettingsSupport.newInstance(XMLSettingsSupport.java:75)
+     [exec] 	at org.netbeans.modules.settings.convertors.XMLSettingsSupport$SettingsRecognizer.instanceCreate(XMLSettingsSupport.java:610)
+     [exec] Caused: java.io.IOException
+     [exec] 	at org.netbeans.modules.settings.convertors.XMLSettingsSupport$SettingsRecognizer.instanceCreate(XMLSettingsSupport.java:612)
+     [exec] 	at org.netbeans.modules.settings.convertors.SerialDataConvertor$SettingsInstance.instanceCreate(SerialDataConvertor.java:399)
+     [exec] [catch] at org.netbeans.core.windows.persistence.PersistenceManager.getTopComponentPersistentForID(PersistenceManager.java:545)
+     [exec] 	at org.netbeans.core.windows.persistence.PersistenceManager.getTopComponentForID(PersistenceManager.java:630)
+     [exec] 	at org.netbeans.core.windows.PersistenceHandler.getTopComponentForID(PersistenceHandler.java:453)
+     [exec] 	at org.netbeans.core.windows.WindowManagerImpl.getTopComponentForID(WindowManagerImpl.java:995)
+     [exec] 	at org.netbeans.core.windows.WindowManagerImpl.findTopComponent(WindowManagerImpl.java:273)
+     [exec] 	at org.openide.windows.OpenComponentAction.getTopComponent(OpenComponentAction.java:53)
+     [exec] 	at org.openide.windows.OpenComponentAction.actionPerformed(OpenComponentAction.java:66)
+     [exec] 	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:176)
+     [exec] 	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+     [exec] 	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+     [exec] 	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+     [exec] 	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:179)
+     [exec] 	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+     [exec] 	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+     [exec] 	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+     [exec] 	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+     [exec] 	at java.desktop/javax.swing.AbstractButton.doClick(AbstractButton.java:374)
+     [exec] 	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI.doClick(BasicMenuItemUI.java:986)
+     [exec] 	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI$Handler.mouseReleased(BasicMenuItemUI.java:1030)
+     [exec] 	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+     [exec] 	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+     [exec] 	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+     [exec] 	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+     [exec] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+     [exec] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+     [exec] 	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+     [exec] 	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+     [exec] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+     [exec] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+     [exec] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+     [exec] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+     [exec] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+     [exec] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+     [exec] 	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+     [exec] 	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+     [exec] Content: 
+     [exec] <?xml version="1.0" encoding="UTF-8"?>
+     [exec] <!DOCTYPE settings PUBLIC "-//NetBeans//DTD Session settings 1.0//EN" "http://www.netbeans.org/dtds/sessionsettings-1_0.dtd">
+     [exec] <settings version="1.0">
+     [exec]   <instance class="com.billooms.rosetteviewer.RosetteViewerTopComponent"/>
+     [exec] </settings>
+     [exec] ALL [null]: Class: class com.billooms.rosetteviewer.RosetteViewerTopComponent
+     [exec] ALL [null]: Source: MultiFileObject@65b67f76[Windows2Local/Components/RosetteViewerTopComponent.settings]
+     [exec] INFO [org.netbeans.core.startup.layers.BinaryFS]: value = com.billooms.rosetteviewer.RosetteViewerTopComponent from Actions/Window/com-billooms-rosetteviewer-RosetteViewerTopComponent.instance
+     [exec] java.lang.NullPointerException: Cannot invoke "java.beans.PropertyChangeSupport.addPropertyChangeListener(java.beans.PropertyChangeListener)" because "this.pcs" is null
+     [exec] 	at com.billooms.rosette.RosetteEditPanel.addPropertyChangeListener(RosetteEditPanel.java:212)
+     [exec] 	at java.desktop/javax.swing.plaf.synth.SynthPanelUI.installListeners(SynthPanelUI.java:89)
+     [exec] 	at java.desktop/javax.swing.plaf.synth.SynthPanelUI.installUI(SynthPanelUI.java:69)
+     [exec] 	at java.desktop/javax.swing.JComponent.setUI(JComponent.java:740)
+     [exec] 	at java.desktop/javax.swing.JPanel.setUI(JPanel.java:153)
+     [exec] 	at java.desktop/javax.swing.JPanel.updateUI(JPanel.java:129)
+     [exec] 	at java.desktop/javax.swing.JPanel.<init>(JPanel.java:89)
+     [exec] 	at java.desktop/javax.swing.JPanel.<init>(JPanel.java:112)
+     [exec] 	at java.desktop/javax.swing.JPanel.<init>(JPanel.java:120)
+     [exec] 	at com.billooms.rosette.RosetteEditPanel.<init>(RosetteEditPanel.java:54)
+     [exec] 	at com.billooms.rosetteviewer.RosetteViewerTopComponent.<init>(RosetteViewerTopComponent.java:91)
+     [exec] 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+     [exec] Caused: java.lang.reflect.InvocationTargetException
+     [exec] 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:72)
+     [exec] 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+     [exec] 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+     [exec] [catch] at org.netbeans.core.startup.layers.BinaryFS$AttrImpl.getValue(BinaryFS.java:669)
+     [exec] 	at org.netbeans.core.startup.layers.BinaryFS$BFSBase.getAttribute(BinaryFS.java:506)
+     [exec] 	at org.openide.filesystems.MultiFileObject.getAttribute(MultiFileObject.java:918)
+     [exec] 	at org.openide.filesystems.MultiFileObject.getAttribute(MultiFileObject.java:851)
+     [exec] 	at org.openide.filesystems.MultiFileObject.getAttribute(MultiFileObject.java:914)
+     [exec] 	at org.openide.filesystems.MultiFileObject.getAttribute(MultiFileObject.java:851)
+     [exec] 	at org.openide.filesystems.MultiFileObject.getAttribute(MultiFileObject.java:772)
+     [exec] 	at org.netbeans.core.startup.layers.BinaryFS$FileMap.get(BinaryFS.java:1085)
+     [exec] 	at org.openide.windows.OpenComponentAction.getTopComponent(OpenComponentAction.java:56)
+     [exec] 	at org.openide.windows.OpenComponentAction.actionPerformed(OpenComponentAction.java:66)
+     [exec] 	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:176)
+     [exec] 	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+     [exec] 	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+     [exec] 	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+     [exec] 	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:179)
+     [exec] 	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+     [exec] 	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+     [exec] 	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+     [exec] 	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+     [exec] 	at java.desktop/javax.swing.AbstractButton.doClick(AbstractButton.java:374)
+     [exec] 	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI.doClick(BasicMenuItemUI.java:986)
+     [exec] 	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI$Handler.mouseReleased(BasicMenuItemUI.java:1030)
+     [exec] 	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+     [exec] 	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+     [exec] 	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+     [exec] 	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+     [exec] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+     [exec] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+     [exec] 	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+     [exec] 	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+     [exec] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+     [exec] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+     [exec] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+     [exec] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+     [exec] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+     [exec] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+     [exec] 	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+     [exec] 	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+     [exec] SEVERE [global]
+     [exec] java.lang.IllegalStateException: Cannot find TopComponent with preferredID RosetteViewerTopComponent, see IDE log for more details.
+     [exec] 	at org.openide.windows.OpenComponentAction.actionPerformed(OpenComponentAction.java:69)
+     [exec] 	at org.openide.awt.AlwaysEnabledAction$1.run(AlwaysEnabledAction.java:176)
+     [exec] 	at org.openide.util.actions.ActionInvoker$1.run(ActionInvoker.java:70)
+     [exec] 	at org.openide.util.actions.ActionInvoker.doPerformAction(ActionInvoker.java:91)
+     [exec] 	at org.openide.util.actions.ActionInvoker.invokeAction(ActionInvoker.java:74)
+     [exec] 	at org.openide.awt.AlwaysEnabledAction.actionPerformed(AlwaysEnabledAction.java:179)
+     [exec] 	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972)
+     [exec] 	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314)
+     [exec] 	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407)
+     [exec] 	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262)
+     [exec] 	at java.desktop/javax.swing.AbstractButton.doClick(AbstractButton.java:374)
+     [exec] 	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI.doClick(BasicMenuItemUI.java:986)
+     [exec] 	at java.desktop/javax.swing.plaf.basic.BasicMenuItemUI$Handler.mouseReleased(BasicMenuItemUI.java:1030)
+     [exec] 	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6621)
+     [exec] 	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+     [exec] 	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+     [exec] 	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+     [exec] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575)
+     [exec] 	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+     [exec] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+     [exec] 	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780)
+     [exec] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+     [exec] 	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+     [exec] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+     [exec] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+     [exec] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+     [exec] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+     [exec] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+     [exec] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+     [exec] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+     [exec] 	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+     [exec] 	at org.netbeans.core.TimableEventQueue.dispatchEvent(TimableEventQueue.java:136)
+     [exec] [catch] at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+     [exec] 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)

@@ -1,0 +1,318 @@
+ [nb-javac] /home/paul/git/COrnLathe/CLclass/src/com/billooms/clclass/CLclass.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 1 warning
+ [nb-javac] /home/paul/git/COrnLathe/Comment/src/com/billooms/comment/CommentNode.java:41: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 1 warning
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/Controls.java:92: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/CoarseFineNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/ControlsChildFactory.java:35: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/ControlsNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/CutCurveNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/FeedRateNode.java:43: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Controls/src/com/billooms/controls/ThreadsNode.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 7 warnings
+ [nb-javac] /home/paul/git/COrnLathe/Drawables/src/com/billooms/drawables/PtDefinedLine.java:54: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Drawables/src/com/billooms/drawables/PtNode.java:38: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Drawables/src/com/billooms/drawables/vecmath/Vector3d.java:174: warning: [cast] redundant cast to double
+ [nb-javac] 3 warnings
+ [nb-javac] /home/paul/git/COrnLathe/CutList/src/com/billooms/cutlist/CutList.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 1 warning
+ [nb-javac] /home/paul/git/COrnLathe/Spirals/src/com/billooms/spirals/SpiralNode.java:45: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 1 warning
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/CustomProfile.java:89: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/CustomProfile.java:120: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/CustomProfile.java:129: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/CustomProfileChildFactory.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/CustomProfileNode.java:48: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/Profiles.java:77: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/ProfilesChildFactory.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Profiles/src/com/billooms/profiles/ProfilesNode.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 8 warnings
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/AddProfilePanel.java:27: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/AddProfilePanel.java:55: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/ProfileEditorTopComponent.java:124: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/ProfileEditorTopComponent.java:183: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/ProfileEditorTopComponent.java:198: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/ProfileEditorTopComponent.java:198: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/ProfileEditorTopComponent.java:198: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/ProfileEditor/src/com/billooms/profileeditor/ProfileEditorTopComponent.java:406: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] 8 warnings
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/CustomPattern.java:114: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/CustomPattern.java:155: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/CustomPattern.java:164: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/CustomPatternChildFactory.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/CustomPatternNode.java:48: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/Patterns.java:77: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/PatternsChildFactory.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Patterns/src/com/billooms/patterns/PatternsNode.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 8 warnings
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/AddPatternPanel.java:27: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/AddPatternPanel.java:63: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/PatternEditorTopComponent.java:127: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/PatternEditorTopComponent.java:188: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/PatternEditorTopComponent.java:205: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/PatternEditorTopComponent.java:205: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/PatternEditorTopComponent.java:205: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/PatternEditor/src/com/billooms/patterneditor/PatternEditorTopComponent.java:450: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] 8 warnings
+ [nb-javac] /home/paul/git/COrnLathe/PatternBar/src/com/billooms/patternbar/PatternBar.java:104: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/PatternBar/src/com/billooms/patternbar/PatternBarNode.java:52: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 2 warnings
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/Cutter.java:138: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:53: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:58: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:136: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:150: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:271: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:275: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:277: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:279: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:293: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:335: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:360: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:370: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:605: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:608: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:615: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:618: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:43: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:49: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterEditPanel.java:289: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/Cutters.java:60: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CutterNode.java:50: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CuttersChildFactory.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Cutters/src/com/billooms/cutters/CuttersNode.java:63: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 24 warnings
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/Outline.java:146: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/SafePath.java:52: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/SafePath.java:71: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/OutlineNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/OutlinePtNode.java:34: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/SafePathChildFactory.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/SafePathNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Outline/src/com/billooms/outline/SafePtNode.java:34: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 8 warnings
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/Rosette.java:118: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/Rosette.java:140: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CombineNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosette.java:77: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosette.java:274: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosette.java:102: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosette.java:274: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosette.java:131: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosette.java:274: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosetteChildFactory.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/CompoundRosetteNode.java:47: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:59: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:142: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:301: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:313: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:329: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:464: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:779: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:792: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:49: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:55: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteEditPanel.java:628: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/RosetteNode.java:53: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/SliderLabels.java:24: warning: [rawtypes] found raw type: Hashtable
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/SliderLabels.java:38: warning: [unchecked] unchecked call to put(K,V) as a member of the raw type Hashtable
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/SliderLabels.java:55: warning: [unchecked] unchecked call to put(K,V) as a member of the raw type Hashtable
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/SliderLabels.java:38: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/Rosette/src/com/billooms/rosette/SliderLabels.java:55: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 28 warnings
+ [nb-javac] /home/paul/git/COrnLathe/RosetteViewer/src/com/billooms/rosetteviewer/WriteDataPanel.java:28: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/RosetteViewer/src/com/billooms/rosetteviewer/WriteDataPanel.java:66: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] 2 warnings
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:93: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:97: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:256: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:258: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:283: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:283: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:283: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:292: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:292: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:292: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:429: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/RosetteBuilder/src/com/billooms/rosettebuilder/RosetteBuilderTopComponent.java:430: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] 12 warnings
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/CutPoint.java:123: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/CutPoint.java:142: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/CutPoint.java:159: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/surface/Surface.java:78: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/surface/Surface.java:118: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/surface/Surface.java:204: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/CutPoints.java:86: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/GoToPoint.java:61: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/GoToPoint.java:106: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/GoToPoint.java:74: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/GoToPoint.java:106: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/GoToPoint.java:88: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/GoToPoint.java:106: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralCut.java:84: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralCut.java:105: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralCut.java:124: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/OffsetCut.java:181: warning: [cast] redundant cast to double
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/OffsetGroup.java:299: warning: [cast] redundant cast to double
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/OffsetGroup.java:79: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/OffsetGroup.java:98: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/IndexPoint.java:112: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/IndexPoint.java:325: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/IndexPoint.java:128: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/IndexPoint.java:325: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/IndexPoint.java:141: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/IndexPoint.java:325: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/LinePoint.java:88: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/LinePoint.java:273: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/LinePoint.java:105: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/LinePoint.java:273: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/LinePoint.java:121: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/LinePoint.java:273: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/RosettePoint.java:153: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/RosettePoint.java:175: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/RosettePoint.java:196: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/OffRosettePoint.java:111: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:482: warning: [cast] redundant cast to double
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:107: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:431: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:127: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:431: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:149: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PatternPoint.java:431: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PiercePoint.java:91: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PiercePoint.java:190: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PiercePoint.java:104: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PiercePoint.java:190: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PiercePoint.java:117: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/PiercePoint.java:190: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralIndex.java:72: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralIndex.java:85: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralIndex.java:100: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralLine.java:85: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralLine.java:100: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralLine.java:116: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralRosette.java:79: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralRosette.java:93: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/SpiralRosette.java:110: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/CutPointNode.java:65: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/CutPointsChildFactory.java:50: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/CutPointsNode.java:41: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/CutPtNode.java:35: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/GoToPointNode.java:37: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/IndexPointNode.java:45: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/LinePointChildFactory.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/LinePointNode.java:43: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/OffRosettePointNode.java:37: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/RosettePointNode.java:41: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/OffsetCutNode.java:40: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/OffsetGroupChildFactory.java:47: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/OffsetGroupNode.java:37: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/PatternPointNode.java:39: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/PiercePointNode.java:41: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/RosettePointChildFactory.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/SpiralCutChildFactory.java:53: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/SpiralCutNode.java:47: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/SpiralIndexNode.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/SpiralLineNode.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/CutPoints/src/com/billooms/cutpoints/nodes/SpiralRosetteNode.java:42: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 79 warnings
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/MacroSpiralPanel.java:66: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/MacroSpiralPanel.java:110: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/MacroSpiralPanel.java:234: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/MacroSpiralPanel.java:56: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/MacroSpiralPanel.java:160: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:41: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:43: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:44: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:47: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:53: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:57: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:59: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:74: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:158: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:159: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:164: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:165: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:27: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OffsetPanel.java:49: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OutlineEditorTopComponent.java:755: warning: [unchecked] unchecked cast
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/OutlineEditorTopComponent.java:667: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/WriteDataPanel.java:27: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/OutlineEditor/src/com/billooms/outlineeditor/WriteDataPanel.java:52: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] 23 warnings
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CoarseFinePanel.java:48: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CoarseFinePanel.java:254: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CoarseFinePanel.java:348: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CoarseFinePanel.java:485: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CoarseFinePanel.java:44: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CoarseFinePanel.java:256: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefs.java:49: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CutCurvePanel.java:53: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CutCurvePanel.java:362: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CutCurvePanel.java:438: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CutCurvePanel.java:647: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CutCurvePanel.java:48: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/CutCurvePanel.java:373: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FeedRatePanel.java:37: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FeedRatePanel.java:144: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FilterOffsetPanel.java:34: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FilterOffsetPanel.java:36: warning: [unchecked] unchecked call to addItem(E) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FilterOffsetPanel.java:64: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FilterOffsetPanel.java:90: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FilterOffsetPanel.java:32: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/FilterOffsetPanel.java:68: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/GCodeDataObject.java:89: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/GControls.java:36: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/GControls.java:145: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/LinuxCNCPanel.java:49: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/LinuxCNCPanel.java:111: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:233: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:235: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:277: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:287: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:482: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:485: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:50: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/ThreadPanel.java:247: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/SliderLabels.java:24: warning: [rawtypes] found raw type: Hashtable
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/SliderLabels.java:38: warning: [unchecked] unchecked call to put(K,V) as a member of the raw type Hashtable
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/SliderLabels.java:55: warning: [unchecked] unchecked call to put(K,V) as a member of the raw type Hashtable
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/SliderLabels.java:38: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/SliderLabels.java:55: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:48: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:51: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:57: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:63: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:76: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:76: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:76: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:82: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:82: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:82: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:139: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:139: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:139: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:155: warning: [rawtypes] found raw type: DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:155: warning: [unchecked] unchecked call to DefaultComboBoxModel(E[]) as a member of the raw type DefaultComboBoxModel
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:155: warning: [unchecked] unchecked call to setModel(ComboBoxModel<E>) as a member of the raw type JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:422: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:425: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:428: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] /home/paul/git/COrnLathe/GCodeOutput/src/com/billooms/gcodeoutput/hardwareprefs/HardwarePrefPanel.java:429: warning: [rawtypes] found raw type: JComboBox
+ [nb-javac] 59 warnings
+ [nb-javac] /home/paul/git/COrnLathe/COrnFile/src/com/billooms/cornfile/COrnFileDataObject.java:181: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/COrnFile/src/com/billooms/cornfile/COrnDataNode.java:56: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 2 warnings
+ [nb-javac] /home/paul/git/COrnLathe/build/public-package-jars/org-libwrap.jar(/javafx/scene/Node.class): warning: Cannot find annotation method 'value()' in type 'IDProperty': class file for com.sun.javafx.beans.IDProperty not found
+ [nb-javac] warning: No processor claimed any of these annotations: /javafx.beans.DefaultProperty
+ [nb-javac] /home/paul/git/COrnLathe/build/public-package-jars/org-libwrap.jar(/javafx/scene/Node.class): warning: Cannot find annotation method 'value()' in type 'IDProperty': class file for com.sun.javafx.beans.IDProperty not found
+ [nb-javac] /home/paul/git/COrnLathe/build/public-package-jars/org-libwrap.jar(/javafx/scene/Node.class): warning: Cannot find annotation method 'value()' in type 'IDProperty': class file for com.sun.javafx.beans.IDProperty not found
+ [nb-javac] /home/paul/git/COrnLathe/build/public-package-jars/org-libwrap.jar(/javafx/scene/Node.class): warning: Cannot find annotation method 'value()' in type 'IDProperty': class file for com.sun.javafx.beans.IDProperty not found
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/AxesGrid.java:70: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/BowlShape.java:69: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/MultiLine3D.java:63: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/View3DPanel.java:99: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/View3DPanel.java:301: warning: [this-escape] previous possible 'this' escape happens here via invocation
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/Xform.java:30: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] /home/paul/git/COrnLathe/View3D/src/com/billooms/view3d/Xform.java:38: warning: [this-escape] possible 'this' escape before subclass is fully initialized
+ [nb-javac] 12 warnings

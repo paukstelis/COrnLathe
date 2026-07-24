@@ -473,7 +473,9 @@ public abstract class PtDefinedLine implements Drawable, PropertyChangeListener 
    * @param listener
    */
   public void addPropertyChangeListener(PropertyChangeListener listener) {
-    pcs.addPropertyChangeListener(listener);
+    if (pcs != null) {
+        pcs.addPropertyChangeListener(listener);
+    }
   }
 
   /**
@@ -482,7 +484,9 @@ public abstract class PtDefinedLine implements Drawable, PropertyChangeListener 
    * @param listener
    */
   public void removePropertyChangeListener(PropertyChangeListener listener) {
-    pcs.removePropertyChangeListener(listener);
+    if (pcs != null) {
+        pcs.removePropertyChangeListener(listener);
+    }
   }
 
   @Override

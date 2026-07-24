@@ -209,12 +209,16 @@ public class RosetteEditPanel extends JPanel implements PropertyChangeListener {
 
   @Override
   public void addPropertyChangeListener(PropertyChangeListener listener) {
-    pcs.addPropertyChangeListener(listener);
+    if (pcs != null) {
+        pcs.addPropertyChangeListener(listener);
+    }
   }
 
   @Override
   public void removePropertyChangeListener(PropertyChangeListener listener) {
-    pcs.removePropertyChangeListener(listener);
+    if (pcs != null) {
+        pcs.removePropertyChangeListener(listener);
+    }
   }
 
   /** Nested inner class for a panel showing a small plot of the pattern. */

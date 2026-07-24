@@ -161,7 +161,9 @@ public class HardwarePrefs {
    * @param listener
    */
   public synchronized void addPropertyChangeListener(PropertyChangeListener listener) {
-    pcs.addPropertyChangeListener(listener);
+    if (pcs != null) {
+        pcs.addPropertyChangeListener(listener);
+    }
   }
 
   /**
@@ -170,7 +172,9 @@ public class HardwarePrefs {
    * @param listener
    */
   public synchronized void removePropertyChangeListener(PropertyChangeListener listener) {
-    pcs.removePropertyChangeListener(listener);
+    if (pcs != null) {
+        pcs.removePropertyChangeListener(listener);
+    }
   }
 
 }
