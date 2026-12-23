@@ -36,9 +36,11 @@
         <replace file="${work.linux}/${app.name}/etc/${app.name}.conf"
                   token="${BASEDIR}/javafx-sdk/bin"
                   value="${BASEDIR}/javafx-sdk/lib"/>
-
-        <zip destfile="${dist.dir}/${app.name}-linux-x64.zip"
-             basedir="${work.linux}"/>
+        <chmod file="${app.name}" perm="755"/>
+        <zip destfile="${dist.dir}/${app.name}-linux-x64.zip">
+            <zipfileset dir="${work.linux}" excludes="**/bin/${app.name}"/>
+            <zipfileset dir="${work.linux}" includes="**/bin/${app.name}" filemode="755"/>
+        </zip>
         <delete dir="${work.linux}"/>
         <echo message="Created ${dist.dir}/${app.name}-linux-x64.zip"/>
     </target>
@@ -82,9 +84,11 @@
         <replace file="${work.mac}/${app.name}/etc/${app.name}.conf"
                   token="${BASEDIR}/javafx-sdk/bin"
                   value="${BASEDIR}/javafx-sdk/lib"/>
-
-        <zip destfile="${dist.dir}/${app.name}-mac-x64.zip"
-             basedir="${work.mac}"/>
+        <chmod file="${app.name}" perm="755"/>
+        <zip destfile="${dist.dir}/${app.name}-mac-x64.zip">
+            <zipfileset dir="${work.mac}" excludes="**/bin/${app.name}"/>
+            <zipfileset dir="${work.mac}" includes="**/bin/${app.name}" filemode="755"/>
+        </zip>
         <delete dir="${work.mac}"/>
         <echo message="Created ${dist.dir}/${app.name}-mac-x64.zip"/>
     </target>
@@ -106,9 +110,11 @@
         <replace file="${work.macarm}/${app.name}/etc/${app.name}.conf"
                   token="${BASEDIR}/javafx-sdk/bin"
                   value="${BASEDIR}/javafx-sdk/lib"/>
-
-        <zip destfile="${dist.dir}/${app.name}-mac-aarch64.zip"
-             basedir="${work.macarm}"/>
+        <chmod file="${app.name}" perm="755"/>
+        <zip destfile="${dist.dir}/${app.name}-mac-aarch64.zip">
+            <zipfileset dir="${work.macarm}" excludes="**/bin/${app.name}"/>
+            <zipfileset dir="${work.macarm}" includes="**/bin/${app.name}" filemode="755"/>
+        </zip>
         <delete dir="${work.macarm}"/>
         <echo message="Created ${dist.dir}/${app.name}-mac-aarch64.zip"/>
     </target>
