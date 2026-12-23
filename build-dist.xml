@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="COrnLathe-dist" default="dist-all" basedir=".">
+
+    <property name="app.name" value="cornlathe3"/>
+    <property name="dist.dir" value="${basedir}/dist"/>
+    <property name="javafx.sdks.dir" value="${basedir}/javafx-sdks"/>
+    <property name="build.zip" value="${dist.dir}/${app.name}.zip"/>
+
+
+    <target name="clean-dist">
+        <delete dir="${dist.dir}"/>
+        <mkdir dir="${dist.dir}"/>
+    </target>
+
+    <target name="build-base-zip">
+        <ant antfile="build.xml" target="build-zip" inheritAll="false"/>
+    </target>
+
+
+  <!-- filepath: [build-dist.xml](http://_vscodecontentref_/2) -->
+
+    <!-- ============ LINUX ============ -->
+    <target name="dist-linux" depends="build-base-zip">
+        <property name="work.linux" value="${dist.dir}/work-linux"/>
+        <delete dir="${work.linux}"/>
+        <mkdir dir="${work.linux}"/>
+        <unzip src="${build.zip}" dest="${work.linux}"/>
+
+        <copy todir="${work.linux}/${app.name}/javafx-sdk">
+            <fileset dir="${javafx.sdks.dir}/linux"/>
+        </copy>
+        <copy todir="${work.linux}/${app.name}/examples">
+            <fileset dir="${basedir}/examples"/>
+        </copy>
+        <!-- Linux natives live in lib/, not bin/ -->
+        <replace file="${work.linux}/${app.name}/etc/${app.name}.conf"
+                  token="${BASEDIR}/javafx-sdk/bin"
+                  value="${BASEDIR}/javafx-sdk/lib"/>
+
+        <zip destfile="${dist.dir}/${app.name}-linux-x64.zip"
+             basedir="${work.linux}"/>
+        <delete dir="${work.linux}"/>
+        <echo message="Created ${dist.dir}/${app.name}-linux-x64.zip"/>
+    </target>
+
+    <!-- ============ WINDOWS ============ -->
+    <target name="dist-windows" depends="build-base-zip">
+        <property name="work.windows" value="${dist.dir}/work-windows"/>
+        <delete dir="${work.windows}"/>
+        <mkdir dir="${work.windows}"/>
+        <unzip src="${build.zip}" dest="${work.windows}"/>
+
+        <copy todir="${work.windows}/${app.name}/javafx-sdk">
+            <fileset dir="${javafx.sdks.dir}/windows"/>
+        </copy>
+        <copy todir="${work.windows}/${app.name}/examples">
+            <fileset dir="${basedir}/examples"/>
+        </copy>
+
+        <!-- Windows natives are already in bin/, matches conf default, no replace needed -->
+
+        <zip destfile="${dist.dir}/${app.name}-windows-x64.zip"
+             basedir="${work.windows}"/>
+        <delete dir="${work.windows}"/>
+        <echo message="Created ${dist.dir}/${app.name}-windows-x64.zip"/>
+    </target>
+
+    <!-- ============ MAC (Intel) ============ -->
+    <target name="dist-mac" depends="build-base-zip">
+        <property name="work.mac" value="${dist.dir}/work-mac"/>
+        <delete dir="${work.mac}"/>
+        <mkdir dir="${work.mac}"/>
+        <unzip src="${build.zip}" dest="${work.mac}"/>
+
+        <copy todir="${work.mac}/${app.name}/javafx-sdk">
+            <fileset dir="${javafx.sdks.dir}/mac"/>
+        </copy>
+        <copy todir="${work.mac}/${app.name}/examples">
+            <fileset dir="${basedir}/examples"/>
+        </copy>
+        <!-- Mac natives live in lib/, not bin/ -->
+        <replace file="${work.mac}/${app.name}/etc/${app.name}.conf"
+                  token="${BASEDIR}/javafx-sdk/bin"
+                  value="${BASEDIR}/javafx-sdk/lib"/>
+
+        <zip destfile="${dist.dir}/${app.name}-mac-x64.zip"
+             basedir="${work.mac}"/>
+        <delete dir="${work.mac}"/>
+        <echo message="Created ${dist.dir}/${app.name}-mac-x64.zip"/>
+    </target>
+
+    <!-- ============ MAC (Apple Silicon) ============ -->
+    <target name="dist-mac-aarch64" depends="build-base-zip">
+        <property name="work.macarm" value="${dist.dir}/work-mac-aarch64"/>
+        <delete dir="${work.macarm}"/>
+        <mkdir dir="${work.macarm}"/>
+        <unzip src="${build.zip}" dest="${work.macarm}"/>
+
+        <copy todir="${work.macarm}/${app.name}/javafx-sdk">
+            <fileset dir="${javafx.sdks.dir}/mac-aarch64"/>
+        </copy>
+        <copy todir="${work.macarm}/${app.name}/examples">
+            <fileset dir="${basedir}/examples"/>
+        </copy>
+        <!-- Mac natives live in lib/, not bin/ -->
+        <replace file="${work.macarm}/${app.name}/etc/${app.name}.conf"
+                  token="${BASEDIR}/javafx-sdk/bin"
+                  value="${BASEDIR}/javafx-sdk/lib"/>
+
+        <zip destfile="${dist.dir}/${app.name}-mac-aarch64.zip"
+             basedir="${work.macarm}"/>
+        <delete dir="${work.macarm}"/>
+        <echo message="Created ${dist.dir}/${app.name}-mac-aarch64.zip"/>
+    </target>
+
+    <target name="dist-all" depends="clean-dist,dist-linux,dist-windows,dist-mac,dist-mac-aarch64">
+        <echo message="All platform distributions built in ${dist.dir}"/>
+    </target>
+
+</project>

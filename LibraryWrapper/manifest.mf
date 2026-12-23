@@ -1,7 +1,0 @@
-Manifest-Version: 1.0
-OpenIDE-Module: org.libwrap
-OpenIDE-Module-Display-Name: JavaFX 21 Library Wrapper
-OpenIDE-Module-Specification-Version: 1.0
-Class-Path: ext/javafx.base.jar ext/javafx.controls.jar ext/javafx.fxml.jar ext/javafx.graphics.jar ext/javafx.media.jar ext/javafx.swing.jar ext/javafx.web.jar
-
-

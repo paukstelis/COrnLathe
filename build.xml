@@ -16,6 +16,11 @@
                     </path>
 		<!-- Replace the icns file. -->
 		<delete file="${nbdist-resources.dir}/${app.name}.icns"/>
-		<copy tofile="${nbdist-resources.dir}/${app.name}.icns" file="${app.name}.icns" />
+		<copy tofile="${nbdist-resources.dir}/${app.name}.icns" file="${app.name}.icns" />	
+	</target>
+	<target name="-post-jar">
+    	<copy todir="${dist.dir}/examples">
+        	<fileset dir="examples"/>
+    	</copy>
 	</target>
 </project>
